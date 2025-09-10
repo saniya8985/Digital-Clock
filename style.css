@@ -1,0 +1,51 @@
+/* Body ko center banane ke liye */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #db1f90, #0b2c7f);
+    font-family: Arial, sans-serif;
+}
+
+/* Container styling */
+#container {
+    display: flex;
+    flex-direction: column; /* boxes ek ke niche ek rahenge */
+    align-items: center;
+    gap: 15px; /* boxes ke beech gap */
+    background: linear-gradient(135deg, #0b2c7f, #db1f90 );
+    padding: 30px 50px;
+    border-top-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.8);
+    transition : transform 0.3s ease-in-out;
+    cursor: pointer;
+    animation: rotateZoom 3s infinite;
+}
+
+
+@keyframes rotateZoom {
+    0%{
+        transform: rotate(0deg)scale(1);
+    }
+    40%{
+        transform: rotate(18deg)scale(1.5);
+    }
+    70%{
+        transform: rotate(270deg)scale(1.8);
+    }
+    100%{
+        transform: rotate(360deg)scale(0.5);
+    }
+}
+
+
+#container:hover{
+    transform: scale(1.05);
+
+}
+
+
+
